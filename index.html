@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skinnish BD — প্রিমিয়াম হেয়ার কেয়ার সলিউশন</title>
+  <meta name="description" content="Skinnish BD-এর অরিজিনাল Be Bodywise Roll-On Hair Growth Serum, Bare Anatomy Rosemary & Rice Water Hair Growth Spray এবং Hair Bliss Combo। ক্যাশ অন ডেলিভারি সারা বাংলাদেশে।" />
+
+  <!-- Preconnect for speed-optimized Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Section 1: Rotating / Marquee Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="বিশেষ অফার ও ঘোষণা">
+    <div class="marquee-viewport">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>🔥 কম্বো প্যাকে পাবেন “৩৯% ডিসকাউন্টেড প্রোডাক্ট + সরাসরি ২২৫ টাকা ছাড় + ফ্রি ডেলিভারি!”</span>
+          <span>💸 ক্যাশ অন ডেলিভারি সারা বাংলাদেশে!</span>
+          <span>🚛 যেকোনো ২টি প্রোডাক্ট অর্ডার করলেই ফ্রি ডেলিভারি!</span>
+          <span>✅ ১০০% অথেনটিক প্রোডাক্টের নিশ্চয়তা ― Money Back Guarantee !</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>🔥 কম্বো প্যাকে পাবেন “৩৯% ডিসকাউন্টেড প্রোডাক্ট + সরাসরি ২২৫ টাকা ছাড় + ফ্রি ডেলিভারি!”</span>
+          <span>💸 ক্যাশ অন ডেলিভারি সারা বাংলাদেশে!</span>
+          <span>🚛 যেকোনো ২টি প্রোডাক্ট অর্ডার করলেই ফ্রি ডেলিভারি!</span>
+          <span>✅ ১০০% অথেনটিক প্রোডাক্টের নিশ্চয়তা ― Money Back Guarantee !</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2: Sticky Translucent Header (No backdrop-filter for speed) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-grid">
+      <nav class="header-nav" aria-label="প্রধান নেভিগেশন">
+        <a href="#home" class="nav-pill active">Home</a>
+        <a href="#reviews" class="nav-pill">Reviews</a>
+      </nav>
+
+      <a href="#home" class="brand-logo" aria-label="Skinnish BD Home">
+        <img
+          src="assets/Logo/1.webp"
+          alt="Skinnish BD"
+          class="brand-logo-img"
+          width="170"
+          height="42"
+          decoding="async"
+        />
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-pill search-trigger"
+          id="open-search-btn"
+          aria-label="প্রোডাক্ট খুঁজুন"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="action-label">Search</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-pill cart-trigger"
+          id="open-cart-btn"
+          aria-label="কার্ট দেখুন"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="action-label">Cart</span>
+          <span class="cart-badge" id="header-cart-count">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Section 3: Hero Section (Dynamic 3D Stacked Carousel + Live Synced Details) -->
+    <section class="hero-section" aria-label="প্রোডাক্ট শোকেস">
+      <div class="container hero-grid">
+        <!-- Left Column: Live Synced Product Details -->
+        <div class="hero-details" id="hero-details" aria-live="polite">
+          <div class="hero-badge-row">
+            <span class="accent-badge" id="hero-badge">
+              Be Bodywise Advanced hair Growth Serum
+            </span>
+          </div>
+
+          <h1 class="hero-headline" id="hero-headline">
+            DHT ব্লক করে চুল পড়া থামান, চুল হোক আরও ঘন ও মজবুত।
+          </h1>
+
+          <p class="hero-subheadline" id="hero-subheadline">
+            চুলের গোড়া মজবুত করুন ভেতর থেকেই।
+          </p>
+
+          <p class="hero-medium-copy" id="hero-medium-copy">
+            “First ever ২৩% হেয়ার গ্রোথ অ্যাক্টিভস সমৃদ্ধ সিরাম এবং সাথে আছে কোনো চিটচিটে ঝামেলা ছাড়াই ব্যবহারের স্মার্ট রোল-অন অ্যাপ্লিকেটর!”
+          </p>
+
+          <!-- Circular Ingredient Pills -->
+          <div class="hero-ingredients" id="hero-ingredients"></div>
+
+          <!-- Two-Column Paired Bullet Points -->
+          <ul class="hero-benefits-grid" id="hero-benefits"></ul>
+
+          <!-- Trust & Hook Block (Shown on ALL 3 packages) -->
+          <div class="hero-trust-block" id="hero-trust-block">
+            <div class="rating-row">
+              <span class="stars" aria-label="৫ স্টার রেটিং">★★★★★</span>
+              <span class="rating-text">বিশ্বব্যাপী <strong class="ui-highlight-num">15 Million+</strong> Happy Users.</span>
+            </div>
+            <p class="combo-hook">
+              ঘন ও সুন্দর চুল আপনাকে আত্মবিশ্বাস দেয়--তাই চুলের যত্নে কোনো আপস নয়। সিদ্ধান্ত এখন আপনার হাতে!
+            </p>
+          </div>
+
+          <!-- Price Box + External CTA Row -->
+          <div class="hero-cta-wrap">
+            <div class="hero-price-box neu-card-sm">
+              <div class="price-discount-badge" id="hero-discount-badge">
+                39% Special Discount
+              </div>
+              <div class="price-main-row">
+                <span class="current-price" id="hero-price">৳1,275</span>
+                <span class="regular-price" id="hero-regular-price">৳2,090</span>
+              </div>
+            </div>
+
+            <div class="hero-external-cta">
+              <span class="cod-badge-inline">Cash on Delivery</span>
+              <button type="button" class="btn-primary-neu" id="hero-order-btn">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: 3D Stacked / Overlapping Card Carousel (7s auto-advance + border progress) -->
+        <div class="hero-carousel-wrap">
+          <div class="carousel-stage" id="hero-carousel" role="region" aria-roledescription="carousel" aria-label="প্রোডাক্ট স্লাইডার">
+            <!-- Slide 0: Serum -->
+            <button
+              type="button"
+              class="carousel-card is-active"
+              data-index="0"
+              aria-label="Advanced Hair Growth Serum Roll-On"
+            >
+              <svg class="card-progress-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <rect class="card-progress-rect" x="1" y="1" width="98" height="98" rx="6" ry="6" pathLength="100"></rect>
+              </svg>
+              <span class="card-tag card-tag-center">Advanced Hair Growth Serum Roll-On</span>
+              <div class="card-img-frame">
+                <span class="card-discount-corner">39% OFF</span>
+                <img
+                  src="assets/products/Serum.webp"
+                  alt="Be Bodywise Roll-On Hair Growth Serum"
+                  width="420"
+                  height="420"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-footer-mini">
+                <span class="card-size-pill">25ml</span>
+                <div class="card-price-stack">
+                  <span class="card-strike-mini">৳2,090</span>
+                  <span class="card-price-mini">৳1,275</span>
+                </div>
+              </div>
+            </button>
+
+            <!-- Slide 1: Spray -->
+            <button
+              type="button"
+              class="carousel-card is-next"
+              data-index="1"
+              aria-label="Rosemary & Rice Water Hair Spray"
+            >
+              <svg class="card-progress-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <rect class="card-progress-rect" x="1" y="1" width="98" height="98" rx="6" ry="6" pathLength="100"></rect>
+              </svg>
+              <span class="card-tag card-tag-center">Rosemary &amp; Rice Water Hair Spray</span>
+              <div class="card-img-frame">
+                <span class="card-discount-corner">39% OFF</span>
+                <img
+                  src="assets/products/Hair Spray.webp"
+                  alt="Bare Anatomy Rosemary & Rice Water Hair Growth Spray"
+                  width="420"
+                  height="420"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-footer-mini">
+                <span class="card-size-pill">200ml</span>
+                <div class="card-price-stack">
+                  <span class="card-strike-mini">৳2,210</span>
+                  <span class="card-price-mini">৳1,350</span>
+                </div>
+              </div>
+            </button>
+
+            <!-- Slide 2: Combo -->
+            <button
+              type="button"
+              class="carousel-card is-prev"
+              data-index="2"
+              aria-label="Hair Bliss Combo"
+            >
+              <svg class="card-progress-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <rect class="card-progress-rect" x="1" y="1" width="98" height="98" rx="6" ry="6" pathLength="100"></rect>
+              </svg>
+              <span class="card-tag card-tag-center card-tag-accent">Hair Bliss Combo</span>
+              <div class="card-img-frame">
+                <img
+                  src="assets/products/Hair Bliss Combo.webp"
+                  alt="Hair Bliss Combo - Serum + Spray"
+                  width="420"
+                  height="420"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-footer-combo">
+                <span class="combo-red-pill">39% Discounted Products + 225tk Combo Offer + Free Delivery</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Carousel Dots Only (Arrows Removed) -->
+          <div class="carousel-controls">
+            <div class="carousel-dots" id="hero-dots" role="tablist" aria-label="প্যাকেজ নির্বাচন করুন">
+              <button type="button" class="dot is-active" data-index="0" aria-label="স্লাইড ১: সিরাম"></button>
+              <button type="button" class="dot" data-index="1" aria-label="স্লাইড ২: স্প্রে"></button>
+              <button type="button" class="dot" data-index="2" aria-label="স্লাইড ৩: হেয়ার ব্লিস কম্বো"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Social Proof, Video Carousel & Customer Review Post Carousel -->
+    <section class="social-proof-section" id="reviews">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="eyebrow-pill">Trusted by People All Over the World</span>
+          <h2 class="section-title">
+            এই প্রোডাক্টগুলো বিশ্বজুড়ে এত ভাইরাল কেন জানেন?
+          </h2>
+          <p class="section-subtitle bold-subtitle">
+            ―কারণ কোটি কোটি মানুষ এগুলো ব্যবহার করে নিজেদের চুলের সমস্যার বাস্তব সমাধান পেয়েছেন।
+          </p>
+          <div class="happy-users-badge">
+            <span class="ui-highlight-num">15 Million+</span> Happy users.
+          </div>
+        </div>
+
+        <!-- Video Carousel (Thumbnails, NO autoplay, preload="none", Expanding Pill Dots, 5s auto-advance) -->
+        <div class="carousel-block">
+          <div class="carousel-block-head centered-head">
+            <h3 class="block-title">কাস্টমার ও ক্রিয়েটর ভিডিও রিভিউ</h3>
+            <p class="block-sub">কোটি কোটি হ্যাপি কাস্টমারের আস্থা ও পজিটিভ রিভিউ আমাদের মোটিভেটই করে।</p>
+          </div>
+
+          <div class="horizontal-track no-scrollbar" id="video-carousel-track" aria-label="ভিডিও রিভিউ ক্যারোসেল"></div>
+          <div class="pill-pagination" id="video-pagination" aria-label="ভিডিও পেজিনেশন"></div>
+        </div>
+
+        <!-- Customer Review Post Carousel (No crop, no zoom, Expanding Pill Dots, 5s auto-advance) -->
+        <div class="carousel-block">
+          <div class="carousel-block-head centered-head">
+            <h3 class="block-title">ভেরিফায়েড কাস্টমার রিভিউ পোস্ট</h3>
+          </div>
+
+          <div class="horizontal-track no-scrollbar" id="post-carousel-track" aria-label="কাস্টমার রিভিউ পোস্ট ক্যারোসেল"></div>
+          <div class="pill-pagination" id="post-pagination" aria-label="রিভিউ পোস্ট পেজিনেশন"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: One-Page Order Form (3 Selectable Packages) -->
+    <section class="order-section" id="order">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="eyebrow-pill eyebrow-accent">Cash On Delivery― Nationwide</span>
+          <h2 class="section-title">অর্ডার করতে আপনার পছন্দের প্যাকেজ সিলেক্ট করুন</h2>
+          <p class="section-subtitle">অর্ডার করতে নিচের ফর্মটি পূরণ করুন</p>
+        </div>
+
+        <form id="order-form" class="order-layout neu-card" novalidate>
+          <!-- Left: Package Selection -->
+          <div class="order-packages-col">
+            <h3 class="form-col-title">১. প্যাকেজ নির্বাচন করুন</h3>
+
+            <div class="package-options" role="radiogroup" aria-label="প্যাকেজ সমূহ">
+              <!-- Package 1 -->
+              <label class="package-card" data-pkg="serum">
+                <input type="radio" name="package" value="serum" class="sr-only" />
+                <div class="pkg-thumb">
+                  <img src="assets/products/Serum.webp" alt="Be Bodywise Advanced Hair Growth Serum" loading="lazy" width="72" height="72" />
+                </div>
+                <div class="pkg-info">
+                  <div class="pkg-top">
+                    <span class="pkg-name">Be Bodywise Advanced Hair Growth Serum</span>
+                    <span class="pkg-price-group">
+                      <span class="pkg-regular">৳2,090</span>
+                      <span class="pkg-price">৳1,275</span>
+                    </span>
+                  </div>
+                  <p class="pkg-meta">২৩% হেয়ার গ্রোথ অ্যাক্টিভস • DHT ব্লকার</p>
+                </div>
+                <span class="pkg-radio-ui" aria-hidden="true"></span>
+              </label>
+
+              <!-- Package 2 -->
+              <label class="package-card" data-pkg="spray">
+                <input type="radio" name="package" value="spray" class="sr-only" />
+                <div class="pkg-thumb">
+                  <img src="assets/products/Hair Spray.webp" alt="Bare Anatomy Rosemary & Rice Water Hair Growth Spray" loading="lazy" width="72" height="72" />
+                </div>
+                <div class="pkg-info">
+                  <div class="pkg-top">
+                    <span class="pkg-name">Bare Anatomy<br />Rosemary &amp; Rice Water Hair Growth Spray</span>
+                    <span class="pkg-price-group">
+                      <span class="pkg-regular">৳2,210</span>
+                      <span class="pkg-price">৳1,350</span>
+                    </span>
+                  </div>
+                  <p class="pkg-meta">৩ গুণ হেয়ার গ্রোথ বুস্টার • নন-স্টিকি</p>
+                </div>
+                <span class="pkg-radio-ui" aria-hidden="true"></span>
+              </label>
+
+              <!-- Package 3 -->
+              <label class="package-card is-selected" data-pkg="combo">
+                <input type="radio" name="package" value="combo" class="sr-only" checked />
+                <span class="best-value-tag">Best Value • Save 2020 tk</span>
+                <div class="pkg-thumb">
+                  <img src="assets/products/Hair Bliss Combo.webp" alt="Hair Bliss Combo" loading="lazy" width="72" height="72" />
+                </div>
+                <div class="pkg-info">
+                  <div class="pkg-top">
+                    <span class="pkg-name">Hair Bliss Combo (1 Hair Serum + 1 Hair Spray)</span>
+                    <span class="pkg-price-group">
+                      <span class="pkg-regular">৳4,300</span>
+                      <span class="pkg-price">৳2,400</span>
+                    </span>
+                  </div>
+                  <p class="pkg-meta">৩৯% ডিসকাউন্টেড প্রোডাক্ট + সরাসরি ২২৫ টাকা ছাড় + ফ্রি ডেলিভারি!</p>
+                </div>
+                <span class="pkg-radio-ui" aria-hidden="true"></span>
+              </label>
+            </div>
+
+            <!-- Quantity & Delivery Zone -->
+            <div class="order-controls-row">
+              <div class="control-group">
+                <span class="control-label">পরিমাণ (Quantity)</span>
+                <div class="qty-stepper neu-inset">
+                  <button type="button" id="qty-minus" class="qty-btn" aria-label="পরিমাণ কমান">−</button>
+                  <span id="qty-value" class="qty-val">1</span>
+                  <button type="button" id="qty-plus" class="qty-btn" aria-label="পরিমাণ বাড়ান">+</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label for="delivery-zone" class="control-label">ডেলিভারি এলাকা</label>
+                <select id="delivery-zone" name="deliveryZone" class="neu-input neu-select">
+                  <option value="dhaka">ঢাকার ভেতরে (১-৩ দিন) ― ৳80</option>
+                  <option value="outside">ঢাকার বাইরে (৩-৭ দিন) ― ৳120</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Live Order Summary -->
+            <div class="order-summary neu-inset" id="order-summary">
+              <div class="summary-row">
+                <span>নির্বাচিত প্যাকেজ</span>
+                <strong id="summary-pkg-name">Hair Bliss Combo (1 Hair Serum + 1 Hair Spray)</strong>
+              </div>
+              <div class="summary-row">
+                <span>সাবটোটাল (<span id="summary-qty">1</span>টি)</span>
+                <span id="summary-subtotal">৳2,400</span>
+              </div>
+              <div class="summary-row" id="summary-savings-row">
+                <span>কম্বো ডিসকাউন্ট</span>
+                <span class="savings-text" id="summary-savings">-৳225</span>
+              </div>
+              <div class="summary-row">
+                <span>ডেলিভারি চার্জ</span>
+                <span id="summary-delivery" class="free-text">ফ্রি (৳0)</span>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-row summary-total">
+                <span>সর্বমোট পেমেন্ট (COD)</span>
+                <strong id="summary-total">৳2,400</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Customer Details -->
+          <div class="order-fields-col">
+            <h3 class="form-col-title">২. ডেলিভারি তথ্য দিন</h3>
+
+            <div class="field-group">
+              <label for="customer-name" class="field-label">আপনার নাম <span class="req">*</span></label>
+              <input
+                type="text"
+                id="customer-name"
+                name="name"
+                class="neu-input"
+                placeholder="উদাহরণ: তানভীর আহমেদ"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="customer-phone" class="field-label">মোবাইল নম্বর <span class="req">*</span></label>
+              <input
+                type="tel"
+                id="customer-phone"
+                name="phone"
+                class="neu-input"
+                placeholder="উদাহরণ: 01XXXXXXXXX"
+                required
+                autocomplete="tel"
+                inputmode="numeric"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="customer-address" class="field-label">সম্পূর্ণ ডেলিভারি ঠিকানা <span class="req">*</span></label>
+              <textarea
+                id="customer-address"
+                name="address"
+                rows="3"
+                class="neu-input neu-textarea"
+                placeholder="বাসা/রোড নং, এলাকা, থানা ও জেলার নাম লিখুন"
+                required
+                autocomplete="street-address"
+              ></textarea>
+            </div>
+
+            <p id="form-error-msg" class="form-error-msg" role="alert" hidden></p>
+
+            <p class="pre-cta-reassurance">
+              এক টাকাও অগ্রিম নয়, প্রোডাক্ট হাতে পেয়ে ডেলিভারিম্যানের কাছে পেমেন্ট করুন।
+            </p>
+
+            <button type="submit" class="btn-primary-neu btn-submit-full" id="submit-order-btn">
+              Order Now
+            </button>
+
+            <p class="post-cta-note">
+              অর্ডার কনফার্ম করলে আমাদের প্রতিনিধি কল করে ডেলিভারি নিশ্চিত করবেন
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 6: FAQ Section (Only FAQ pill header, Closed by Default) -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header text-center faq-header-only">
+          <span class="eyebrow-pill">FAQ</span>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>কম্বো নেওয়া কি আলাদাভাবে নেওয়ার চেয়ে ভালো?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>চুল পড়া নিয়ন্ত্রণ, নতুন বেবি হেয়ার এবং চুলের ভলিউম সব মিলিয়ে একটি পূর্ণাঙ্গ ও সাশ্রয়ী রুটিন চান, তাঁদের জন্য "HAIR BLISS" কম্বোটিই সবচেয়ে কার্যকর ভ্যালু-ফর-মানি সমাধান। সাথে থাকছে ২২৫/- টাকা ডিসকাউন্ট এবং একদম ফ্রি ডেলিভারি!</p>
+            </div>
+          </div>
+
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>নতুন চুল গজানো ও চুল পড়া বন্ধে এগুলো কীভাবে কাজ করে?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>রোল-অন সিরাম চুলের গোড়ায় পুষ্টি জুগিয়ে চুল পড়া কমাতে ও নতুন বেবি হেয়ার গজাতে সহায়তা করে, অন্যদিকে রোজমেরি ও রাইস ওয়াটার স্ক্যাল্প সুস্থ রেখে চুলের ঘনত্ব, ভলিউম, উজ্জ্বলতা বাড়াতে এবং ভেঙে যাওয়া (Breakage) কমাতে কাজ করে।</p>
+            </div>
+          </div>
+
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>এই প্রোডাক্টগুলো কি Sulphate ও Paraben মুক্ত?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>হ্যাঁ, সিরাম ও স্প্রে উভয়ই Sulphate &amp; Paraben free, তাই নিয়মিত ব্যবহারে স্ক্যাল্পের বাড়তি সুরক্ষা ও চুলের স্বাভাবিক কোমলতা বজায় থাকে।</p>
+            </div>
+          </div>
+
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>কত দিনে ফলাফল পাবো?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>নিয়মিত ব্যবহারে ৩০ দিনে দৃশ্যমান ফলাফল। সেরা ফলাফলের জন্য ৯০ দিন ব্যবহার করুন।</p>
+            </div>
+          </div>
+
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>পুরুষরাও কি ব্যবহার করতে পারবে?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>অবশ্যই! নারী-পুরুষ সকলের জন্য উপযোগী।</p>
+            </div>
+          </div>
+
+          <div class="faq-item neu-card-sm">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>ডেলিভারি কত দিনে পাবো?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>ঢাকার ভেতরে ১-৩ দিন, আর ঢাকার বাইরে ৩-৭ দিন। ক্যাশ অন ডেলিভারি।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 7: Footer Section (2 Boxes + Neumorphic Trust Strip) -->
+  <footer class="site-footer">
+    <div class="container footer-two-col">
+      <!-- Left Box: Logo + Brand Details -->
+      <div class="footer-brand neu-card-sm footer-box">
+        <div class="footer-logo-wrap">
+          <img
+            src="assets/Logo/1.webp"
+            alt="Skinnish BD"
+            class="footer-logo-img"
+            width="170"
+            height="42"
+            loading="lazy"
+          />
+        </div>
+        <p class="footer-about">
+          Skinnish BD আপনার চুলের যত্নে নিয়ে এসেছে প্রকৃতি ও বিজ্ঞানের নিখুঁত কম্বিনেশন। বিশ্বব্যাপী বিভিন্ন দেশের লক্ষ লক্ষ মানুষ এগুলো ব্যবহার করে নিজেদের চুলের সমস্যার বাস্তব সমাধান পেয়েছেন। আমাদের সংগ্রহে থাকা প্রতিটি প্রোডাক্ট শতভাগ অথেনটিক এবং প্রিমিয়াম মানের, যেখানে ব্যবহার করা হয়েছে অর্গানিক ও ক্লিনিক্যালি পরীক্ষিত উপাদান-যা নিরাপদ ও দীর্ঘস্থায়ী সমাধান নিশ্চিত করে।
+        </p>
+      </div>
+
+      <!-- Right Box: Policies & Hotline -->
+      <div class="footer-right-box neu-card-sm footer-box">
+        <ul class="footer-list">
+          <li><button type="button" class="footer-modal-btn" data-policy="terms">Terms &amp; Conditions</button></li>
+          <li><button type="button" class="footer-modal-btn" data-policy="privacy">Privacy Policy</button></li>
+          <li><button type="button" class="footer-modal-btn" data-policy="refund">Return &amp; Refund Policy</button></li>
+        </ul>
+        <a href="tel:01581937336" class="footer-hotline-link">
+          Hotline- 01581937336
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Neumorphic Trust Strip (Theme Primary Blue Surface + White Typography) -->
+    <div class="container trust-strip-wrap">
+      <div class="trust-strip-neu" role="region" aria-label="Skinnish BD Trust Guarantees">
+        <div class="trust-item">
+          <span class="trust-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </span>
+          <span class="trust-label">Authentic &amp; Premium</span>
+        </div>
+
+        <span class="trust-divider" aria-hidden="true"></span>
+
+        <div class="trust-item">
+          <span class="trust-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </span>
+          <span class="trust-label">Money Back Guarantee</span>
+        </div>
+
+        <span class="trust-divider" aria-hidden="true"></span>
+
+        <div class="trust-item">
+          <span class="trust-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </span>
+          <span class="trust-label">Cash On Delivery-Nationwide</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Skinnish BD. All rights reserved.</p>
+        <p>Authentic Hair &amp; Skin Care Solutions in Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal-overlay" id="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-box neu-card">
+      <div class="modal-head">
+        <h3 id="search-modal-title">প্রোডাক্ট খুঁজুন</h3>
+        <button type="button" class="neu-circle-btn modal-close" data-close-modal="search-modal" aria-label="বন্ধ করুন">&times;</button>
+      </div>
+      <input type="search" id="search-input" class="neu-input" placeholder="Serum, Spray, বা Combo লিখে খুঁজুন..." />
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer Modal -->
+  <div class="modal-overlay" id="cart-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+    <div class="modal-box neu-card">
+      <div class="modal-head">
+        <h3 id="cart-modal-title">আপনার কার্ট</h3>
+        <button type="button" class="neu-circle-btn modal-close" data-close-modal="cart-modal" aria-label="বন্ধ করুন">&times;</button>
+      </div>
+      <div id="cart-body" class="cart-body"></div>
+      <div class="cart-actions">
+        <button type="button" class="btn-primary-neu btn-submit-full" id="cart-checkout-btn">
+          অর্ডার ফর্মে যান (Checkout)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Policy Modal -->
+  <div class="modal-overlay" id="policy-modal" hidden role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
+    <div class="modal-box neu-card">
+      <div class="modal-head">
+        <h3 id="policy-modal-title">নীতিমালা</h3>
+        <button type="button" class="neu-circle-btn modal-close" data-close-modal="policy-modal" aria-label="বন্ধ করুন">&times;</button>
+      </div>
+      <div id="policy-modal-body" class="policy-body"></div>
+    </div>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-overlay" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-box neu-card text-center">
+      <div class="confirm-check" aria-hidden="true">✓</div>
+      <h3 id="confirm-modal-title">ধন্যবাদ! আপনার অর্ডারটি গৃহীত হয়েছে</h3>
+      <p id="confirm-modal-msg" class="confirm-msg"></p>
+      <button type="button" class="btn-primary-neu" data-close-modal="confirm-modal">ঠিক আছে</button>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
